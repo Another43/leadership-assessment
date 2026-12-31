@@ -3,10 +3,11 @@
   "dir": "ltr",
   "numLocale": "en-US",
   "ui": {
-    "heroEyebrow": "Inspirational Leadership",
-    "heroTitle": "How do you lead?",
-    "heroLede": "A self-assessment across the six dimensions of leaders who inspire.",
-    "legend": "Rate yourself 1 to 5 on each statement, answering honestly about how you lead today rather than how you hope to. A 5 means you strongly agree, a 3 is neutral, and a 1 means you strongly disagree.",
+    "heroTitle": "Inspirational Leadership Assessment",
+    "heroLede": "Based on the GLP model:",
+    "modelName": "Six Habits of Inspirational Leaders",
+    "legend": "Rate yourself on each statement from 1 to 5 based on how you lead {today}, not how you hope to lead in the future. 1 means strongly disagree, 3 is neutral, and 5 is strongly agree.",
+    "legendToday": "today",
     "scaleKey": [
       "Strongly disagree",
       "Disagree",
@@ -17,24 +18,23 @@
     "begin": "Begin the assessment",
     "reveal": "Reveal my leadership profile",
     "resultsEyebrow": "Your profile",
-    "resultsTitle": "Six dimensions of inspirational leadership",
+    "levelNote": "Your six scores came out level, so none of them stands out as a relative strength, capability or opportunity.",
     "print": "Print or save as PDF",
     "reset": "Start over",
-    "footerTitle": "Inspirational Leadership Self-Assessment.",
-    "footer1": "A reflective tool for leaders who want to grow. Scores describe tendencies, not verdicts, and the pattern across the six matters more than any single number.",
-    "footer2": "Provided by Global Leadership Partners, a non-profit equipping leaders of character to make a positive difference. Replace this line and the mark above with the official logo and footer when you publish.",
+    "footnote": "Note: {model} is the property of Global Leadership Partners, an organization known for inspiring leaders to greater heights worldwide. Results for this self-assessment are normalized to highlight relative differences between the six habits.",
     "langLabel": "Language",
     "partOf": "Part {n} of {total}",
     "back": "Back",
     "next": "Continue",
-    "relStrength": "Relative strength",
-    "growthLabel": "Growth opportunity",
+    "bandStrength": "Strength",
+    "bandCapability": "Capability",
+    "bandOpportunity": "Opportunity",
     "langChoose": "Choose your language"
   },
   "dimensions": [
     {
       "title": "Dream Big",
-      "desc": "Vision, and the courage to imagine what could be.",
+      "desc": "Form a transformational vision linked to the organization's purpose",
       "items": [
         "I regularly generate ideas that challenge conventional thinking.",
         "I am willing to take calculated risks to achieve meaningful goals.",
@@ -44,8 +44,8 @@
       ]
     },
     {
-      "title": "Explain Why",
-      "desc": "Purpose that connects the head and the heart.",
+      "title": "Confirm Why",
+      "desc": "Be clear about the organization's purpose. It's \"why\"",
       "items": [
         "I am driven by a desire to make a meaningful difference.",
         "I emphasize intrinsic motivation (purpose, growth) over external rewards.",
@@ -56,7 +56,7 @@
     },
     {
       "title": "Build Hope",
-      "desc": "Confidence, example, and reasons to believe.",
+      "desc": "Give a compelling reason to believe the vision",
       "items": [
         "I lead by example and do not ask others to do what I would not do.",
         "I consistently communicate confidence that our vision is achievable.",
@@ -67,7 +67,7 @@
     },
     {
       "title": "Show Care",
-      "desc": "Attention, presence, and putting others first.",
+      "desc": "Sense and meet others' emotional needs",
       "items": [
         "I listen attentively and seek to fully understand others.",
         "I take a genuine interest in the lives of those I lead.",
@@ -78,7 +78,7 @@
     },
     {
       "title": "Place Trust",
-      "desc": "Belief in others, and the freedom to deliver.",
+      "desc": "Believe in others; take risks to delegate",
       "items": [
         "I assume positive intent in others' actions.",
         "I avoid unnecessary perfectionism that limits others.",
@@ -89,7 +89,7 @@
     },
     {
       "title": "Use Strengths",
-      "desc": "Knowing, and growing, what people do best.",
+      "desc": "Know, grow, and utilize what people do best",
       "items": [
         "I actively seek to understand others' strengths and interests.",
         "I build relationships that help me know people's strengths deeply.",

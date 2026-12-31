@@ -3,10 +3,11 @@
   "dir": "ltr",
   "numLocale": "es-ES",
   "ui": {
-    "heroEyebrow": "Liderazgo que inspira",
-    "heroTitle": "¿Cómo lideras?",
-    "heroLede": "Una autoevaluación en las seis dimensiones de los líderes que inspiran.",
-    "legend": "Puntúate del 1 al 5 en cada afirmación, respondiendo con honestidad sobre cómo lideras hoy y no sobre cómo te gustaría liderar. Un 5 significa que estás muy de acuerdo, un 3 es neutral y un 1 significa que estás muy en desacuerdo.",
+    "heroTitle": "Evaluación de Liderazgo que Inspira",
+    "heroLede": "Basada en el modelo de GLP:",
+    "modelName": "Seis Hábitos de los Líderes que Inspiran",
+    "legend": "Puntúate en cada afirmación del 1 al 5 según cómo lideras {today}, no según cómo esperas liderar en el futuro. Un 1 significa muy en desacuerdo, un 3 es neutral y un 5 significa muy de acuerdo.",
+    "legendToday": "hoy",
     "scaleKey": [
       "Muy en desacuerdo",
       "En desacuerdo",
@@ -17,24 +18,23 @@
     "begin": "Comenzar la autoevaluación",
     "reveal": "Ver mi perfil de liderazgo",
     "resultsEyebrow": "Tu perfil",
-    "resultsTitle": "Seis dimensiones del liderazgo que inspira",
+    "levelNote": "Tus seis puntuaciones quedaron parejas, así que ninguna destaca como fortaleza, capacidad u oportunidad relativa.",
     "print": "Imprimir o guardar como PDF",
     "reset": "Empezar de nuevo",
-    "footerTitle": "Autoevaluación de Liderazgo que Inspira.",
-    "footer1": "Una herramienta de reflexión para líderes que quieren crecer. Las puntuaciones describen tendencias, no veredictos, y el conjunto de las seis dice más que cualquier número aislado.",
-    "footer2": "Ofrecida por Global Leadership Partners, una organización sin ánimo de lucro que forma líderes de carácter para marcar una diferencia positiva. Sustituye esta línea y el logotipo de arriba por los oficiales al publicar.",
+    "footnote": "Nota: {model} es propiedad de Global Leadership Partners, una organización reconocida por inspirar a líderes de todo el mundo a alcanzar nuevas alturas. Los resultados de esta autoevaluación están normalizados para resaltar las diferencias relativas entre los seis hábitos.",
     "langLabel": "Idioma",
     "partOf": "Parte {n} de {total}",
     "back": "Atrás",
     "next": "Continuar",
-    "relStrength": "Fortaleza relativa",
-    "growthLabel": "Oportunidad de crecimiento",
+    "bandStrength": "Fortaleza",
+    "bandCapability": "Capacidad",
+    "bandOpportunity": "Oportunidad",
     "langChoose": "Elige tu idioma"
   },
   "dimensions": [
     {
       "title": "Sueña en grande",
-      "desc": "Visión y el valor de imaginar lo que podría ser.",
+      "desc": "Formar una visión transformadora vinculada al propósito de la organización",
       "items": [
         "Genero con frecuencia ideas que desafían el pensamiento convencional.",
         "Estoy dispuesto a asumir riesgos calculados para lograr metas significativas.",
@@ -44,8 +44,8 @@
       ]
     },
     {
-      "title": "Explica el porqué",
-      "desc": "Un propósito que conecta la mente y el corazón.",
+      "title": "Confirma el porqué",
+      "desc": "Tener claro el propósito de la organización. Es su \"porqué\"",
       "items": [
         "Me impulsa el deseo de marcar una diferencia significativa.",
         "Doy más importancia a la motivación interna (propósito, crecimiento) que a las recompensas externas.",
@@ -56,7 +56,7 @@
     },
     {
       "title": "Construye esperanza",
-      "desc": "Confianza, ejemplo y motivos para creer.",
+      "desc": "Dar razones convincentes para creer en la visión",
       "items": [
         "Predico con el ejemplo y no pido a los demás que hagan lo que yo no haría.",
         "Comunico de forma constante la confianza en que nuestra visión es alcanzable.",
@@ -67,7 +67,7 @@
     },
     {
       "title": "Cuida a las personas",
-      "desc": "Atención, presencia y anteponer a los demás.",
+      "desc": "Percibir y atender las necesidades emocionales de los demás",
       "items": [
         "Escucho con atención y busco comprender plenamente a los demás.",
         "Me intereso de forma genuina por la vida de quienes lidero.",
@@ -78,7 +78,7 @@
     },
     {
       "title": "Confía en los demás",
-      "desc": "Creer en los demás y darles libertad para lograrlo.",
+      "desc": "Creer en los demás; arriesgarse a delegar",
       "items": [
         "Asumo una intención positiva en las acciones de los demás.",
         "Evito el perfeccionismo innecesario que limita a los demás.",
@@ -89,7 +89,7 @@
     },
     {
       "title": "Aprovecha las fortalezas",
-      "desc": "Conocer, y desarrollar, lo que cada persona hace mejor.",
+      "desc": "Conocer, desarrollar y aprovechar lo que cada persona hace mejor",
       "items": [
         "Busco activamente comprender las fortalezas e intereses de los demás.",
         "Cultivo relaciones que me permiten conocer a fondo las fortalezas de las personas.",

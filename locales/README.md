@@ -48,11 +48,14 @@ Three rules that matter:
 1. **Keep the six dimensions in the same order as `en.json`**, and five statements inside each.
    Scores are matched by position, not by name. Reordering them silently scrambles the results.
 2. **Keep anything in curly braces exactly as it is.** `{n}` and `{total}` are replaced by
-   numbers. `Part {n} of {total}` becomes "Part 3 of 6". You may move them within the sentence,
-   but do not translate or delete them.
+   numbers, so `Part {n} of {total}` becomes "Part 3 of 6". `{model}` in `footnote` becomes the
+   model's name from `modelName`, in italics, and `{today}` in `legend` becomes the word in
+   `legendToday`, in bold. You may move them within the sentence, but do not translate or
+   delete them.
 3. **Every value is plain text.** There is no markup to preserve anywhere in these files. If a
-   line appears bold or italic in the assessment, the page decides that — `footerTitle` is the
-   name of the assessment and always renders bold, for instance. Just translate the words.
+   line appears bold or italic in the assessment, the page decides that — the model's name
+   under the title always renders in italics, and the word in `legendToday` always renders
+   bold, for instance. Just translate the words.
 
 ### A different alphabet
 
@@ -68,7 +71,8 @@ properly. Nothing in the code needs to change.
 ```
 
 `import` is a stylesheet URL — a Google Fonts link works. `serif` is used for headings, `sans`
-for everything else. Leave the whole block out if the default faces are fine.
+for everything else. Leave the whole block out and the assessment stays in Arial, which is
+what every Latin-script language uses and needs no download.
 
 If your language reads right to left, set `"dir": "rtl"` and the entire layout mirrors. There is
 nothing else to do.

@@ -14,30 +14,31 @@
 
   /* Every key the interface reads. Every value is plain text — no markup anywhere, so a
      translator never has to preserve a tag. Where the design needs emphasis, the page builds
-     it (see footerTitle, which renders bold ahead of footer1).
+     it: {model} in footnote becomes modelName in italics, {today} in legend becomes
+     legendToday in bold.
      list:   this value is an array of exactly N strings
      vars:   placeholders that must survive translation                              */
   var UI = {
-    heroEyebrow:    {},
     heroTitle:      {},
     heroLede:       {},
-    legend:         {},
+    modelName:      {},
+    legend:         { vars: ["today"] },
+    legendToday:    {},
     scaleKey:       { list: SCALE },
     begin:          {},
     reveal:         {},
     resultsEyebrow: {},
-    resultsTitle:   {},
+    levelNote:      {},
     print:          {},
     reset:          {},
-    footerTitle:    {},
-    footer1:        {},
-    footer2:        {},
+    footnote:       { vars: ["model"] },
     langLabel:      {},
     partOf:         { vars: ["n", "total"] },
     back:           {},
     next:           {},
-    relStrength:    {},
-    growthLabel:    {},
+    bandStrength:   {},
+    bandCapability: {},
+    bandOpportunity:{},
     langChoose:     {}
   };
 
@@ -69,7 +70,7 @@
     var out = [];
     (vars || []).forEach(function (v) {
       if (s.indexOf("{" + v + "}") === -1)
-        out.push({ level: "error", where: where, msg: "Must keep the placeholder {" + v + "} — it is replaced by a number." });
+        out.push({ level: "error", where: where, msg: "Must keep the placeholder {" + v + "} — the page fills it in." });
     });
     (s.match(/\{(\w+)\}/g) || []).forEach(function (found) {
       var name = found.slice(1, -1);
